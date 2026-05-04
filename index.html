@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Afra Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Hi, I'm Afra 👋</h1>
+  <p>Frontend Developer | CSE Student</p>
+  <a href="#projects" class="btn">View My Work</a>
+  <button onclick="toggleDarkMode()">🌙 Mode</button>
+</section>
+
+
+<!-- SKILLS -->
+<section>
+  <h2>Skills</h2>
+  <p>HTML | CSS | JavaScript | React (Basics)</p>
+</section>
+
+<!-- PROJECT -->
+<section id="projects">
+  <h2>🎯 Placement Eligibility Predictor (JavaScript Project)</h2>
+
+  <p>
+    A web application that evaluates student placement eligibility based on CGPA,
+    academics, skills, and backlogs. It provides real-time feedback, company predictions,
+    and improvement suggestions.
+  </p>
+
+ 
+
+  <!-- PROJECT UI -->
+  <div class="container">
+    <h3>Check Eligibility</h3>
+
+    <input id="name" placeholder="Name"><br>
+    <input id="cgpa" placeholder="CGPA"><br>
+    <input id="tenth" placeholder="10th %"><br>
+    <input id="twelfth" placeholder="12th %"><br>
+    <input id="skills" placeholder="Skills (Java, Python...)"><br>
+    <input id="backlogs" placeholder="Backlogs"><br>
+
+    <button onclick="checkEligibility()">Check</button>
+
+    <p id="result"></p>
+    <p id="companies"></p>
+
+    <div class="progress-bar">
+      <div id="progress"></div>
+    </div>
+
+    <p id="suggestions"></p>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2>Contact</h2>
+  <p>Email: afraulfath2006@gmail.com</p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
